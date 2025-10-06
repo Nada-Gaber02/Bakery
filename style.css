@@ -1,0 +1,345 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+*{
+    font-family: "Alegreya Sans", serif;
+}
+
+.part1{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center center;
+    overflow: auto;
+}
+
+.nav{
+    margin-top: 1%;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.navLogo{
+    float: left;
+
+}
+
+.navLogo img{
+    width: 50%;
+}
+
+.navItem{
+    float: right;
+}
+
+.navbar{
+    display: inline-block;
+    margin-inline: 12px;
+}
+
+.navbar a{
+    float: right;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.text{
+    color: white;
+    text-align: center;
+    margin-top: 8%;
+    font-size: 24px;
+}
+
+.btn1{
+    color: white;
+    border: 2px solid transparent;
+    font-size: 16px;
+    padding: 22px 22px;
+    background-color: #8e7754;
+}
+
+.btn1 a{
+    color: white;
+    text-decoration: none;
+}
+
+.btn2{
+    color: white;
+    border: 2px solid white;
+    font-size: 16px;
+    padding: 22px 22px;
+    background-color: transparent;
+    margin-left: 0.5%;
+}
+
+.btn2 a{
+    color: white;
+    text-decoration: none;
+}
+
+
+.container{
+    margin-left: 10%;
+    margin-right: 6%;
+}
+
+.section2{
+    margin-top: 7%;
+}
+
+.part2{
+    width: 50%;
+    float: left;
+}
+.part2 img{
+    width: 90%;
+    
+}
+
+.big{
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.text2{
+    color: grey;
+    font-size: 17px;
+    line-height: 40px;
+}
+
+.img1{
+    width: 44px;
+    height: 44px;
+    border: 1px solid #BEBEBE;
+    border-radius: 50px;
+}
+
+.section4{
+    margin-top: 17%;
+    background-color: #f8f8f8;
+    height: 100vh;
+    width: 100%;
+    
+}
+
+.big3{
+    font-size: 32px;
+    margin-left: 10%;
+    margin-top: 10%;
+    font-weight: 400;
+}
+
+.text5{
+    color: grey;
+    font-size: 17px;
+    margin-left: 10%;
+    line-height: 40px;
+}
+
+.part4{
+    width: 50%;
+    float: right;
+    margin: auto;
+}
+
+.part4 img{
+    width: 75%;
+    height: auto;
+    vertical-align: top;
+    margin-left: 10%;
+    margin-top: 10%;
+}
+.big2{
+    font-size: 32px;
+    font-weight: 400;
+}
+.text3{
+    color: grey;
+    font-size: 17px;
+}
+
+.section5{
+    margin-top: 15%;
+}
+
+.section5 p{
+    text-align: center;
+}
+
+.card{
+    width: 33.3%;
+    text-align: center;
+    float: left;
+}
+
+.card img{
+    width: 85%;
+}
+
+.clear{
+    clear: left;
+}
+
+.section7{
+    margin-top: 12%;
+    
+}
+
+.part7{
+    width: 50%;
+    float: left;
+}
+
+.part7 img{
+    width: 36px;
+    height: 36px;
+    background-color: #8e7754;
+    border-radius: 50px;
+}
+.img-map{
+    width: 45%;
+}
+
+/*.section8{
+    margin-top: 17%;
+    background-color: #403d38;
+    overflow: auto;
+    width: 100%;
+}
+
+.container2{
+    margin-top: 5%;
+    margin-left: 13%;
+    background-color: #403d38;
+    position: relative;
+    margin-bottom: 4%;
+}
+
+.part8{
+    float: left;
+}
+.part8x{
+    float: left;
+    margin-left: 1%;
+}
+.part8y{
+    float: left;
+    margin-left: 1%
+}
+
+
+.part8x img{
+    width: 30px;
+    height: 30px;
+}
+
+.part8y img{
+    width: 30px;
+    height: 30px;
+}
+
+.part9 img{
+    width: 36px;
+    height: 36px;
+}
+
+.section10{
+    margin: 0px;
+    padding: 0px;
+    background-color: #353330;
+}
+
+.part10{
+    margin: 0px;
+    padding: 0px;
+    background-color: #353330;
+    text-align: center;
+}
+
+.part10 img{
+    margin-top: 2%;
+    max-width: 100%;
+    
+}
+
+.part11 img{
+    background-color: #484540;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    color: #8c8a86;
+    border-radius: 50%;
+    margin-bottom: 5%;
+}*/
+
+.section8{
+    background-color: #403d38;
+    height: 60vh;
+    margin-top: 10%;
+}
+
+.container3{
+    margin-left: 10%;
+}
+
+.card2{
+    width: 20%;
+    float: left;
+}
+
+h4{
+    color: white;
+    font-size: 18px;
+}
+
+.text4{
+    color: gray;
+    line-height: 40px;
+}
+
+.card2 img{
+    width: 30px;
+    height: 30px;
+}
+
+.specialC{
+    margin-left: 4%;
+}
+.backImg{
+    background-image: url(images/contact-details-map.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    tab
+}
+
+.backImg img{
+    width: 45px;
+    height: 45px;
+}
+
+.cardfinal{
+    background-color: #353330;
+    height: 50vh;
+    text-align: center;
+}
+
+.cardfinal img{
+    width: 25%;
+    margin-top: 3%;
+}
+
+.part11 img{
+    color: #8c8a86;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #484540;
+    background-color: #484540;
+}
+
+.part11 a{
+
+}
